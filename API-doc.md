@@ -1,0 +1,22 @@
+- POST `/api/signup`
+  - description:
+    - creates a trainer or client account depending on type passed in.
+  - content-type:
+    - application/json
+  - parameters:
+    - req.body.email
+    - req.body.password
+    - req.body.type // 'client' or 'trainer'.
+  - response:
+    - 201: Jwt token.
+    - 400: error message.
+
+- POST `/api/login`
+  - content-type:
+    - application/json
+  - parameters:
+    - req.body.email
+    - req.body.password
+  - response:
+    - 201: Jwt token.
+    - 400: error message.
