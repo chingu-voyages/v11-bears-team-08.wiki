@@ -1,4 +1,4 @@
-- POST `/api/signup`
+- POST `/signup`
   - description:
     - creates a trainer or client account depending on type passed in.
   - content-type:
@@ -11,7 +11,7 @@
     - 200: Jwt token.
     - 400: error message.
 
-- POST `/api/login`
+- POST `/login`
   - content-type:
     - application/json
   - parameters:
