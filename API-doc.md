@@ -18,5 +18,5 @@
     - req.body.email
     - req.body.password
   - response:
-    - 201: Jwt token.
+    - 200: Jwt token.
     - 400: error message.
