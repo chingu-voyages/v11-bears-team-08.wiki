@@ -8,7 +8,7 @@
     - req.body.password
     - req.body.type // 'client' or 'trainer'.
   - response:
-    - 201: Jwt token.
+    - 200: Jwt token.
     - 400: error message.
 
 - POST `/api/login`
